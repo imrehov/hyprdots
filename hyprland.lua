@@ -1,0 +1,20 @@
+-- Migrated from hyprland.conf; the original .conf files are retained as backups.
+-- Lua API: https://wiki.hypr.land/configuring/
+local defaults = require("UserConfigs.01-UserDefaults")
+hl.env("EDITOR", defaults.editor)
+hl.on("hyprland.start", function()
+    hl.exec_cmd("$HOME/.config/hypr/initial-boot.sh")
+end)
+
+require("configs.Keybinds")
+require("UserConfigs.Startup_Apps")
+require("UserConfigs.ENVariables")
+require("UserConfigs.Laptops")
+require("UserConfigs.LaptopDisplay")
+require("UserConfigs.WindowRules")
+require("UserConfigs.UserDecorations")
+require("UserConfigs.UserAnimations")
+require("UserConfigs.UserKeybinds")
+require("UserConfigs.UserSettings")
+require("monitors")
+require("workspaces")

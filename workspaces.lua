@@ -1,0 +1,1 @@
+-- No active workspace rules in the old workspaces.conf.
